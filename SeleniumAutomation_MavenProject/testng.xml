@@ -1,0 +1,8 @@
+
+<suite name="Suite">
+    <test name="Demo Test">
+        <classes>
+            <class name="TestingMaven.TestingDemo"/>
+        </classes>
+    </test>
+</suite>
